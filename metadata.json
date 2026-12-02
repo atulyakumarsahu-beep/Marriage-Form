@@ -1,0 +1,6 @@
+{
+  "name": "Vivah Register",
+  "description": "Panchayat Samiti Office, Dunguripali Marriage Registration & Official Certificate Generator (Hindu Marriage Act-1955)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

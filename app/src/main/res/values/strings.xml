@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Vivah Register</string>
+    <string name="office_title">PANCHAYAT SAMITI OFFICE, DUNGURIPALI</string>
+    <string name="act_subtitle">REGISTRATION UNDER HINDU MARRIAGE ACT-1955</string>
+    <string name="district_state">Dist: SUBARNAPUR, State: ODISHA</string>
+    <string name="certificate_heading">CERTIFICATE OF MARRIAGE</string>
+</resources>
